@@ -288,6 +288,7 @@ function buildPlayerStats(rows, studentsById, level) {
   });
   return [...map.values()].sort(function(a, b) {
     if ((b.rating || 0) !== (a.rating || 0)) return (b.rating || 0) - (a.rating || 0);
+    if ((b.score || 0) !== (a.score || 0)) return (b.score || 0) - (a.score || 0);
     if (b.first !== a.first) return b.first - a.first;
     if (b.second !== a.second) return b.second - a.second;
     if (b.third !== a.third) return b.third - a.third;
@@ -622,7 +623,7 @@ function renderPlayers(rows, studentsById, pinyin) {
       _sr.sort(function(a, b) {
         var va = Number(a[sortField] || 0);
         var vb = Number(b[sortField] || 0);
-        return (va - vb) * sortDir;
+        return (va - vb) * sortDir || (sortField === "rating" ? (b.score || 0) - (a.score || 0) : 0);
       });
     }
     paint(_sr, 1);
