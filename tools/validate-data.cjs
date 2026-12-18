@@ -6,6 +6,11 @@ const root = path.resolve(__dirname, '..');
 const read = file => JSON.parse(fs.readFileSync(path.join(root, 'data', file), 'utf8'));
 const students = read('students.json'), rows = read('results.json'), ledger = read('identity_events.json');
 const view = identity.project(students, rows, ledger);
+const pinyin = read('pinyin.json');
+for (const person of view.students) {
+  const entry = pinyin[person.name];
+  if (!entry || !entry.full || !entry.short) throw new Error('缺少姓名拼音，请运行 python tools/update-pinyin.py：' + person.name);
+}
 identity.metadata(view, read('player_profiles.json'), read('player_achievements.json'));
 const validIds = new Set([...students.map(p => p.id), ...view.students.map(p => p.id), ...Object.keys(view.aliases)]);
 for (const profile of read('player_profiles.json')) {

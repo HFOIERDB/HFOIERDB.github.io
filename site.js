@@ -212,7 +212,7 @@ function applySchoolAliases(rows, aliases) {
 // 加载 students.json(每个学生唯一 sid + 三个学校字段),返回 { byId, list } 两个结构
 async function loadStudents() {
   try {
-    const r = await fetch("./data/students.json?v=" + Date.now());
+    const r = await fetch("./data/students.json", { cache: "no-cache" });
     if (!r.ok) return { byId: {}, list: [] };
     const list = await r.json();
     if (!Array.isArray(list)) return { byId: {}, list: [] };
@@ -911,18 +911,10 @@ function renderContestDetail(rows, teamRows, studentsById) {
   // ===== Render Players Tab =====
   // Pre-compute max rating for each student from ALL records (跨校合并)
   var maxRatingForSid = {};
-  list.forEach(function(p) {
-    var sid = String(p.student_id || "");
+  rows.forEach(function(r) {
+    var sid = String(r.student_id || "");
     if (!sid) return;
-    if (maxRatingForSid[sid] !== undefined) return;
-    var mr = 0;
-    rows.forEach(function(r) {
-      if (String(r.student_id || "") === sid) {
-        var rlv = getRatingLevel(r, rows);
-        if (rlv > mr) mr = rlv;
-      }
-    });
-    maxRatingForSid[sid] = mr;
+    maxRatingForSid[sid] = Math.max(maxRatingForSid[sid] || 0, getRatingLevel(r, rows));
   });
   function renderPlayers() {
     var keyword = normalize(searchInput && searchInput.value);

@@ -8,5 +8,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install pypinyin==0.55.0
+          python tools/update-pinyin.py
       - run: node tools/validate-data.cjs
       - run: node --test tests/identity.test.cjs
