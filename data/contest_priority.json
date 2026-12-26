@@ -1,7 +1,13 @@
 [
   {
+    "pattern": "NGOI 2027",
+    "priority": 95,
+    "note": "排名采用公示总排名。"
+  },
+  {
     "pattern": "NOIP 2026",
-    "priority": 96
+    "priority": 96,
+    "note": "安徽（AH）获奖分数线：一等奖 148 分，二等奖 104 分，三等奖 71 分。"
   },
   {
     "pattern": "2026年合肥市赛初中组",

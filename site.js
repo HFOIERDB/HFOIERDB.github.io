@@ -866,6 +866,12 @@ function renderContestDetail(rows, teamRows, studentsById) {
   if (!contestName && uniqueContests.length === 1) contestName = uniqueContests[0];
 
   title.textContent = contestName ? "比赛详情: " + contestName : "比赛详情";
+  var noteElement = document.getElementById("contestNote");
+  if (noteElement) {
+    var contestConfig = (contestPriorityRules || []).find(function(rule) { return rule.pattern === contestName; });
+    noteElement.textContent = contestConfig && contestConfig.note || "";
+    noteElement.hidden = !noteElement.textContent;
+  }
   var isMunicipalContest = contestName.indexOf("年合肥市赛") >= 0;
   var isCspContest = /CSP-[JS]/.test(contestName);
   var showSchoolAwards = isMunicipalContest || isCspContest;
@@ -1127,6 +1133,11 @@ function buildContestScoreRanks(rows) {
     groups.get(contest).push(row);
   });
   groups.forEach(function(group) {
+    // 公示总排名覆盖全体参赛者，不能按本站收录的合肥子集重排。
+    if (group.every(function(row) { return row.rank_scope === "overall"; })) {
+      group.forEach(function(row) { ranks.set(row, row.rank); });
+      return;
+    }
     if (!group.every(function(row) { return Number.isFinite(row.contest_score); })) {
       var firstRankForScore = new Map();
       group.forEach(function(row) {

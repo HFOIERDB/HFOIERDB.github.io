@@ -84319,5 +84319,83 @@
     "year": 2026,
     "rank": 74,
     "student_id": "s950"
+  },
+  {
+    "id": "r9030",
+    "student_id": "s11",
+    "name": "程语墨",
+    "school": "合肥市五十中学东校",
+    "contest": "NGOI 2027",
+    "year": 2027,
+    "grade": "初一",
+    "contest_score": 148,
+    "rank": 116,
+    "rank_scope": "overall",
+    "award": "二等奖"
+  },
+  {
+    "id": "r9031",
+    "student_id": "s431",
+    "name": "甘浳欣",
+    "school": "中国科学技术大学附属中学",
+    "contest": "NGOI 2027",
+    "year": 2027,
+    "grade": "初二",
+    "contest_score": 126,
+    "rank": 221,
+    "rank_scope": "overall",
+    "award": "二等奖"
+  },
+  {
+    "id": "r9032",
+    "student_id": "s2030",
+    "name": "王婧琪",
+    "school": "合肥市第八中学",
+    "contest": "NGOI 2027",
+    "year": 2027,
+    "grade": "高二",
+    "contest_score": 95,
+    "rank": 403,
+    "rank_scope": "overall",
+    "award": "三等奖"
+  },
+  {
+    "id": "r9033",
+    "student_id": "s22",
+    "name": "邹圣菡",
+    "school": "合肥市五十中学东校",
+    "contest": "NGOI 2027",
+    "year": 2027,
+    "grade": "初一",
+    "contest_score": 90,
+    "rank": 422,
+    "rank_scope": "overall",
+    "award": "三等奖"
+  },
+  {
+    "id": "r9034",
+    "student_id": "s31",
+    "name": "朱羽婕",
+    "school": "中国科学技术大学附属中学",
+    "contest": "NGOI 2027",
+    "year": 2027,
+    "grade": "初一",
+    "contest_score": 81,
+    "rank": 442,
+    "rank_scope": "overall",
+    "award": "三等奖"
+  },
+  {
+    "id": "r9035",
+    "student_id": "s2301",
+    "name": "汝盛琪",
+    "school": "合肥市行知学校",
+    "contest": "NGOI 2027",
+    "year": 2027,
+    "grade": "初二",
+    "contest_score": 64,
+    "rank": 535,
+    "rank_scope": "overall",
+    "award": "三等奖"
   }
 ]
