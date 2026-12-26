@@ -11,6 +11,12 @@ function escapeHtml(value) {
     .replaceAll("'", "&#39;");
 }
 
+function getPlayerNameClass(sid, rating, studentsById) {
+  var person = studentsById && studentsById[String(sid || "")];
+  if (person && person.name_color === "pink") return "name-pink";
+  return rating >= 4 ? "rl-" + rating : "rl-default";
+}
+
 function getAwardLevel(award) {
   const text = normalize(award);
   if (/一等奖|一级|一等|gold|first|金奖/.test(text)) return 1;
@@ -591,7 +597,7 @@ function renderPlayers(rows, studentsById, pinyin) {
     }
     tbody.innerHTML = pageItems.map(function(row, idx) {
       var rank = start + idx + 1;
-      var rl1 = row.rating >= 4 ? " rl-" + row.rating : " rl-default";
+      var rl1 = " " + getPlayerNameClass(row.sid, row.rating, studentsById);
       return "<tr><td>" + rank + "</td><td>" + "<a class=\"table-link" + rl1 + "\" href=\"./hfoi-player-detail?sid=" + encodeURIComponent(row.sid) + "\">" + escapeHtml(row.name) + "</a></td><td><a class=\"table-link\" href=\"./hfoi-school-detail?school=" + encodeURIComponent(row.school) + "\">" + escapeHtml(row.school) + "</a></td><td>" + row.first + "</td><td>" + row.second + "</td><td>" + row.third + "</td><td>" + row.total + "</td><td>" + String(row.rating || 0) + "</td><td>" + (Math.max(0,row.score)||0) + "</td></tr>";
     }).join("");
     summary.textContent = "第 " + page + " / " + totalPages + " 页 | 共 " + list.length + " 名选手";
@@ -956,7 +962,7 @@ function renderContestDetail(rows, teamRows, studentsById) {
 
   tbody.innerHTML = visibleList.map(function(row) {
       var rl2 = maxRatingForSid[String(row.student_id || "")] || 0;
-      var rlCls = rl2 >= 4 ? " rl-" + rl2 : " rl-default";
+      var rlCls = " " + getPlayerNameClass(row.student_id, rl2, studentsById);
       var rank = scoreRanks.get(row) ?? row.rank;
       var scoreCell = showContestScores ? '<td>' + escapeHtml(row.contest_score ?? "—") + '</td>' : '';
       return '<tr><td>' + escapeHtml(rank) + '</td><td>' + '<a class="table-link' + rlCls + '" href="./hfoi-player-detail?sid=' + encodeURIComponent(row.student_id || "") + '">' + escapeHtml(row.name) + '</a></td><td>' + '<a class="table-link" href="./hfoi-school-detail?school=' + encodeURIComponent(row.school) + '">' + escapeHtml(row.school) + '</a></td>' + scoreCell + '<td>' + escapeHtml(row.award) + '</td><td>' + escapeHtml(row.year) + '</td></tr>';
@@ -1226,7 +1232,7 @@ function renderPlayerDetail(rows, profiles, studentsById, identityAliases) {
     var maxRating = 0;
     list.forEach(function(r) { var rlv = getRatingLevel(r, rows); if (rlv > maxRating) maxRating = rlv; });
     ratingEl.textContent = maxRating > 0 ? maxRating + " 级" : "-";
-    if (title) title.className = maxRating >= 4 ? "rl-" + maxRating : "rl-default";
+    if (title) title.className = getPlayerNameClass(sid, maxRating, studentsById);
   }
 
   tbody.innerHTML = list.map(function(row) {
@@ -1659,7 +1665,7 @@ function renderSchoolPlayerList(list, allRows, studentsById) {
     var pageItems = players.slice(start, end);
 
     tbody.innerHTML = pageItems.map(function(p, idx) {
-      var rlCls = p.maxRating >= 4 ? " rl-" + p.maxRating : "rl-default";
+      var rlCls = getPlayerNameClass(p.sid, p.maxRating, studentsById);
       var rlText = p.maxRating > 0 ? p.maxRating : "-";
       return '<tr><td>' + (start + idx + 1) + '</td><td><a class="table-link ' + rlCls + '" href="./hfoi-player-detail?sid=' + encodeURIComponent(p.sid) + '">' + escapeHtml(p.name) + '</a></td><td>' + rlText + '</td></tr>';
     }).join("");

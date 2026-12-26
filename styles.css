@@ -683,6 +683,9 @@ input::placeholder {
 .rl-9 { color: #ff8c00; }
 .rl-10 { color: #ff0000; }
 
+.table-link.name-pink,
+.name-pink { color: #e91e8f; }
+
 .footer small { font-weight: 700; color: #888; font-size: 0.85rem; }
 
 /* Achievement tags */
