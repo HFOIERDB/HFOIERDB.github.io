@@ -84329,8 +84329,9 @@
     "year": 2027,
     "grade": "初一",
     "contest_score": 148,
-    "rank": 116,
-    "rank_scope": "overall",
+    "rank": 1,
+    "overall_rank": 116,
+    "rank_scope": "hefei",
     "award": "二等奖"
   },
   {
@@ -84342,8 +84343,9 @@
     "year": 2027,
     "grade": "初二",
     "contest_score": 126,
-    "rank": 221,
-    "rank_scope": "overall",
+    "rank": 2,
+    "overall_rank": 221,
+    "rank_scope": "hefei",
     "award": "二等奖"
   },
   {
@@ -84355,8 +84357,9 @@
     "year": 2027,
     "grade": "高二",
     "contest_score": 95,
-    "rank": 403,
-    "rank_scope": "overall",
+    "rank": 3,
+    "overall_rank": 403,
+    "rank_scope": "hefei",
     "award": "三等奖"
   },
   {
@@ -84368,8 +84371,9 @@
     "year": 2027,
     "grade": "初一",
     "contest_score": 90,
-    "rank": 422,
-    "rank_scope": "overall",
+    "rank": 4,
+    "overall_rank": 422,
+    "rank_scope": "hefei",
     "award": "三等奖"
   },
   {
@@ -84381,8 +84385,9 @@
     "year": 2027,
     "grade": "初一",
     "contest_score": 81,
-    "rank": 442,
-    "rank_scope": "overall",
+    "rank": 5,
+    "overall_rank": 442,
+    "rank_scope": "hefei",
     "award": "三等奖"
   },
   {
@@ -84394,8 +84399,9 @@
     "year": 2027,
     "grade": "初二",
     "contest_score": 64,
-    "rank": 535,
-    "rank_scope": "overall",
+    "rank": 6,
+    "overall_rank": 535,
+    "rank_scope": "hefei",
     "award": "三等奖"
   }
 ]
