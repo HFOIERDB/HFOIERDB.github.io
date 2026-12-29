@@ -71,6 +71,11 @@
     "priority": 111
   },
   {
+    "pattern": "NGOI 2025",
+    "priority": 111.5,
+    "note": "排名为合肥选手排名，同分并列。"
+  },
+  {
     "pattern": "NOIP 2024",
     "priority": 112
   },
@@ -97,6 +102,11 @@
   {
     "pattern": "WC2024",
     "priority": 118
+  },
+  {
+    "pattern": "NGOI 2024",
+    "priority": 118.5,
+    "note": "排名为合肥选手排名，同分并列。"
   },
   {
     "pattern": "NOIP 2023",
