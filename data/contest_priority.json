@@ -38,6 +38,11 @@
     "priority": 103
   },
   {
+    "pattern": "NGOI 2026",
+    "priority": 104,
+    "note": "排名为合肥选手排名，同分并列。"
+  },
+  {
     "pattern": "NOIP 2025",
     "priority": 105
   },
