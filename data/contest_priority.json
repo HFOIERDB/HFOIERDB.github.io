@@ -2,12 +2,26 @@
   {
     "pattern": "NGOI 2027",
     "priority": 95,
-    "note": "排名为合肥选手排名。"
+    "note": "排名为合肥选手排名。第六届女生赛全国统一分数线（安徽同样适用）：一等奖 160 分，二等奖 111 分，三等奖 60 分。",
+    "note_sources": [
+      {
+        "title": "官方依据",
+        "url": "https://www.noi.cn/xw/2026-12-11/956511.shtml"
+      }
+    ],
+    "cutoff_status": "verified"
   },
   {
     "pattern": "NOIP 2026",
     "priority": 96,
-    "note": "安徽（AH）获奖分数线：一等奖 148 分，二等奖 104 分，三等奖 71 分。"
+    "note": "安徽（AH）获奖分数线：一等奖 148 分，二等奖 104 分，三等奖 71 分。",
+    "note_sources": [
+      {
+        "title": "官方依据",
+        "url": "https://noi.ccf.org.cn/xw/2026-12-11/956929.shtml"
+      }
+    ],
+    "cutoff_status": "verified"
   },
   {
     "pattern": "2026年合肥市赛初中组",
@@ -16,12 +30,26 @@
   {
     "pattern": "CSP-S 2026",
     "priority": 98,
-    "note": "安徽（AH）第二轮评级分数线：一级 132 分，二级 35 分；安徽不设三级。"
+    "note": "安徽（AH）第二轮评级分数线：一级 132 分，二级 35 分；安徽不设三级。",
+    "note_sources": [
+      {
+        "title": "官方依据",
+        "url": "https://csp-js.ccf.org.cn/xw/2026-11-13/960125.shtml"
+      }
+    ],
+    "cutoff_status": "verified"
   },
   {
     "pattern": "CSP-J 2026",
     "priority": 99,
-    "note": "安徽（AH）第二轮评级分数线：一级 261 分，二级 184 分，三级 114 分。"
+    "note": "安徽（AH）第二轮评级分数线：一级 261 分，二级 184 分，三级 114 分。",
+    "note_sources": [
+      {
+        "title": "官方依据",
+        "url": "https://csp-js.ccf.org.cn/xw/2026-11-13/960125.shtml"
+      }
+    ],
+    "cutoff_status": "verified"
   },
   {
     "pattern": "NOI 2026（含夏令营）",
@@ -30,32 +58,74 @@
   },
   {
     "pattern": "APIO 2026 中国区",
-    "priority": 101
+    "priority": 101,
+    "note": "中国区统一获奖分数线（安徽同样适用）：金牌 196 分，银牌 155 分，铜牌 116 分。",
+    "note_sources": [
+      {
+        "title": "官方依据",
+        "url": "https://www.noi.cn/xw/2026-05-11/891305.shtml"
+      }
+    ],
+    "cutoff_status": "verified"
   },
   {
     "pattern": "NOI2026安徽省选（前 25 的合肥选手）",
-    "priority": 102
+    "priority": 102,
+    "note": "安徽省选按 NOIP 与省选标准分加权（30% / 70%），结合省队名额选拔；不能用单一原始分数线表示 A/B 队入围条件。",
+    "note_sources": [
+      {
+        "title": "官方依据",
+        "url": "https://www.noi.cn/gs/xw/ah/2025-11-11/852978.shtml"
+      }
+    ],
+    "cutoff_status": "selection-rule"
   },
   {
     "pattern": "WC2026",
-    "priority": 103
+    "priority": 103,
+    "cutoff_status": "pending"
   },
   {
     "pattern": "NGOI 2026",
     "priority": 104,
-    "note": "排名为合肥选手排名，同分并列。"
+    "note": "排名为合肥选手排名，同分并列。",
+    "cutoff_status": "pending"
   },
   {
     "pattern": "NOIP 2025",
-    "priority": 105
+    "priority": 105,
+    "note": "安徽（AH）获奖分数线：一等奖 129 分，二等奖 100 分，三等奖 86 分。",
+    "note_sources": [
+      {
+        "title": "官方依据",
+        "url": "https://www.noi.cn/xw/2025-12-13/854070.shtml"
+      }
+    ],
+    "cutoff_status": "verified"
   },
   {
     "pattern": "CSP-S 2025",
-    "priority": 106
+    "priority": 106,
+    "note": "安徽（AH）第二轮评级分数线：一级 115 分，二级 30 分；安徽不设三级。",
+    "note_sources": [
+      {
+        "title": "官方依据",
+        "url": "https://www.noi.cn/xw/2025-11-14/853110.shtml"
+      }
+    ],
+    "cutoff_status": "verified"
   },
   {
     "pattern": "CSP-J 2025",
-    "priority": 107
+    "priority": 107,
+    "note": "安徽（AH）第二轮评级分数线：一级 257 分，二级 205 分，三级 130 分。",
+    "note_sources": [
+      {
+        "title": "官方依据",
+        "url": "https://www.noi.cn/xw/2025-11-14/853110.shtml"
+      }
+    ],
+    "cutoff_status": "verified"
   },
   {
     "pattern": "NOI 2025（含夏令营）",
@@ -64,36 +134,90 @@
   },
   {
     "pattern": "APIO 2025",
-    "priority": 109
+    "priority": 109,
+    "note": "中国区统一获奖分数线（安徽同样适用）：金牌 193 分，银牌 130 分，铜牌 80 分。",
+    "note_sources": [
+      {
+        "title": "官方依据",
+        "url": "https://www.noi.cn/xw/2025-05-19/842324.shtml"
+      }
+    ],
+    "cutoff_status": "verified"
   },
   {
     "pattern": "NOI 2025 安徽省选（前 25 的合肥选手）",
-    "priority": 110
+    "priority": 110,
+    "note": "安徽省选按 NOIP 与省选标准分加权（30% / 70%），结合省队名额选拔；不能用单一原始分数线表示 A/B 队入围条件。",
+    "note_sources": [
+      {
+        "title": "官方依据",
+        "url": "https://www.noi.cn/gs/xw/ah/2025-02-17/838023.shtml"
+      }
+    ],
+    "cutoff_status": "selection-rule"
   },
   {
     "pattern": "WC2025",
-    "priority": 111
+    "priority": 111,
+    "cutoff_status": "pending"
   },
   {
     "pattern": "NGOI 2025",
     "priority": 111.5,
-    "note": "排名为合肥选手排名，同分并列。"
+    "note": "排名为合肥选手排名，同分并列。",
+    "cutoff_status": "pending"
   },
   {
     "pattern": "NOIP 2024",
-    "priority": 112
+    "priority": 112,
+    "note": "安徽（AH）获奖分数线：一等奖 145 分，二等奖 70 分，三等奖 40 分。",
+    "note_sources": [
+      {
+        "title": "官方依据",
+        "url": "https://www.noi.cn/xw/2024-12-17/836102.shtml"
+      }
+    ],
+    "cutoff_status": "verified"
   },
   {
     "pattern": "CSP-S 2024",
-    "priority": 113
+    "priority": 113,
+    "note": "安徽（AH）第二轮评级分数线：一级 165 分，二级 105 分，三级 60 分。",
+    "note_sources": [
+      {
+        "title": "官方依据",
+        "url": "https://www.noi.cn/xw/2024-11-19/834421.shtml"
+      }
+    ],
+    "cutoff_status": "verified"
   },
   {
     "pattern": "CSP-J 2024",
-    "priority": 114
+    "priority": 114,
+    "note": "安徽（AH）第二轮评级分数线：一级 260 分，二级 170 分，三级 80 分。",
+    "note_sources": [
+      {
+        "title": "官方依据",
+        "url": "https://www.noi.cn/xw/2024-11-19/834421.shtml"
+      }
+    ],
+    "cutoff_status": "verified"
   },
   {
     "pattern": "NOI 2024（含夏令营）",
-    "priority": 115
+    "priority": 115,
+    "note": "全国统一奖牌分数线（安徽同样适用）：金牌 538 分，银牌 409 分，铜牌 314 分。A 类选手划线时加 5 分，原始成绩不变。",
+    "note_sources": [
+      {
+        "title": "官方依据",
+        "url": "https://noi.ccf.org.cn/zxzy/lnzl/2024-11-14/834333.shtml"
+      },
+      {
+        "title": "评奖规则",
+        "url": "https://www.noi.cn/xw/2024-07-09/827621.shtml"
+      }
+    ],
+    "cutoff_status": "verified"
   },
   {
     "pattern": "APIO 2024",
@@ -110,22 +234,48 @@
   {
     "pattern": "NGOI 2024",
     "priority": 118.5,
-    "note": "排名为合肥选手排名，同分并列。"
+    "note": "排名为合肥选手排名，同分并列。",
+    "cutoff_status": "pending"
   },
   {
     "pattern": "NOIP 2023",
-    "priority": 119
+    "priority": 119,
+    "note": "安徽（AH）获奖分数线：一等奖 146 分，二等奖 100 分；安徽不设三等奖。",
+    "note_sources": [
+      {
+        "title": "官方依据",
+        "url": "https://www.noi.cn/xw/2023-12-11/810300.shtml"
+      }
+    ],
+    "cutoff_status": "verified"
   },
   {
     "pattern": "CSP-S 2023",
-    "priority": 120
+    "priority": 120,
+    "note": "安徽（AH）第二轮评级分数线：一级 140 分，二级 80 分，三级 55 分。",
+    "note_sources": [
+      {
+        "title": "官方依据",
+        "url": "https://www.noi.cn/xw/2023-11-15/798182.shtml"
+      }
+    ],
+    "cutoff_status": "verified"
   },
   {
     "pattern": "CSP-J 2023",
-    "priority": 121
+    "priority": 121,
+    "note": "安徽（AH）第二轮评级分数线：一级 195 分，二级 90 分，三级 40 分。",
+    "note_sources": [
+      {
+        "title": "官方依据",
+        "url": "https://www.noi.cn/xw/2023-11-15/798182.shtml"
+      }
+    ],
+    "cutoff_status": "verified"
   },
   {
     "pattern": "NOI 2023（含夏令营）",
-    "priority": 122
+    "priority": 122,
+    "cutoff_status": "pending"
   }
 ]
