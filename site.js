@@ -871,12 +871,6 @@ function renderContestDetail(rows, teamRows, studentsById) {
     var contestConfig = (contestPriorityRules || []).find(function(rule) { return rule.pattern === contestName; });
     noteElement.textContent = contestConfig && contestConfig.note || "";
     noteElement.hidden = !noteElement.textContent;
-    if (!noteElement.hidden) {
-      (contestConfig.note_sources || []).forEach(function(source) {
-        if (!/^https:\/\//.test(source.url || "")) return;
-        noteElement.innerHTML += ' <a class="table-link" href="' + escapeHtml(source.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(source.title || "来源") + '</a>';
-      });
-    }
   }
   var isMunicipalContest = contestName.indexOf("年合肥市赛") >= 0;
   var isCspContest = /CSP-[JS]/.test(contestName);

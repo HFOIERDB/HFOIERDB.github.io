@@ -46,4 +46,4 @@ NOI 2025、NOI 2026 原有分数线由用户提供，本次保留；未将其改
 
 本站 NGOI 使用对应 NOI 赛季命名：NGOI 2027 对应 2026 年 11 月举办的第六届，NGOI 2026 对应第五届，NGOI 2025 对应第四届，NGOI 2024 对应第三届；本次沿用现有名称。
 
-后续维护：在 data/contest_priority.json 中修改 note、note_sources、cutoff_status；比赛详情页自动展示说明和来源。
+后续维护：在 data/contest_priority.json 中修改 note、note_sources、cutoff_status；比赛详情页仅展示分数线说明，来源留存在配置和本核验记录中。
