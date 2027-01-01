@@ -71,7 +71,6 @@
   {
     "pattern": "NOI2026安徽省选（前 25 的合肥选手）",
     "priority": 102,
-    "note": "安徽省选按 NOIP 与省选标准分加权（30% / 70%），结合省队名额选拔；不能用单一原始分数线表示 A/B 队入围条件。",
     "note_sources": [
       {
         "title": "官方依据",
@@ -88,7 +87,6 @@
   {
     "pattern": "NGOI 2026",
     "priority": 104,
-    "note": "排名为合肥选手排名，同分并列。",
     "cutoff_status": "pending"
   },
   {
@@ -147,7 +145,6 @@
   {
     "pattern": "NOI 2025 安徽省选（前 25 的合肥选手）",
     "priority": 110,
-    "note": "安徽省选按 NOIP 与省选标准分加权（30% / 70%），结合省队名额选拔；不能用单一原始分数线表示 A/B 队入围条件。",
     "note_sources": [
       {
         "title": "官方依据",
@@ -164,7 +161,6 @@
   {
     "pattern": "NGOI 2025",
     "priority": 111.5,
-    "note": "排名为合肥选手排名，同分并列。",
     "cutoff_status": "pending"
   },
   {
@@ -234,7 +230,6 @@
   {
     "pattern": "NGOI 2024",
     "priority": 118.5,
-    "note": "排名为合肥选手排名，同分并列。",
     "cutoff_status": "pending"
   },
   {
