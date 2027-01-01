@@ -114,13 +114,11 @@ function getRatingLevel(row, allRows) {
     return 7;
   }
   if (isPrimary) {
-    if (rank <= 20) return 4;
     if (/一等奖/.test(award)) return 3;
     if (/二等奖/.test(award)) return 2;
     if (/三等奖/.test(award)) return 1;
   }
   if (isMiddle) {
-    if (rank <= 20) return 5;
     if (/一等奖/.test(award)) return 4;
     if (/二等奖/.test(award)) return 3;
     if (/三等奖/.test(award)) return 2;

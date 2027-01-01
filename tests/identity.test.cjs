@@ -78,6 +78,27 @@ test('真实数据接入身份层后评级、评分和奖项统计保持不变',
   assert.equal(stats.score,originals.reduce((sum,p)=>sum+p.score,0));
   assert.equal(merged.rows.length,records.length);
 });
+test('合肥市赛仅按奖项评级，历史最高评级仍包含其他比赛', () => {
+  const vm=require('node:vm');
+  const source=fs.readFileSync(path.resolve(__dirname,'../site.js'),'utf8');
+  const context={}; vm.runInNewContext(source.slice(0,source.indexOf('\ninit();')),context);
+  for (const [group,levels] of [['小学',[3,2,1]],['初中',[4,3,2]]]) {
+    for (const rank of [1,20,21,200]) {
+      for (const [index,award] of ['一等奖','二等奖','三等奖'].entries()) {
+        assert.equal(context.getRatingLevel({contest:'2026年合肥市赛'+group+'组',award,rank}),levels[index]);
+      }
+      assert.equal(context.getRatingLevel({contest:'2026年合肥市赛'+group+'组',award:'',rank}),0);
+    }
+  }
+  const records=[
+    {student_id:'s1',contest:'2026年合肥市赛初中组',rank:1,award:'一等奖'},
+    {student_id:'s1',contest:'CSP-J 2026',rank:20,award:'一级'}
+  ];
+  assert.equal(context.buildPlayerStats(records,{s1:{name:'测试选手'}})[0].rating,5);
+  assert.equal(context.getRatingLevel({contest:'CSP-S 2026',rank:20,award:'一级'}),6);
+  assert.equal(context.getRatingLevel({contest:'NOIP 2026',rank:20,award:'一等奖'}),7);
+});
+
 test('本机服务持久化、并发冲突、撤销、跨站防护及只读预览', async t => {
   const temp=fs.mkdtempSync(path.join(os.tmpdir(),'hfoi-identity-')); fs.mkdirSync(path.join(temp,'data'));
   for (const [name,value] of Object.entries({'students.json':people,'results.json':rows,'identity_events.json':ledger([]),'player_profiles.json':[],'player_achievements.json':{}})) fs.writeFileSync(path.join(temp,'data',name),JSON.stringify(value));
