@@ -15,11 +15,13 @@
   },
   {
     "pattern": "CSP-S 2026",
-    "priority": 98
+    "priority": 98,
+    "note": "安徽（AH）第二轮评级分数线：一级 132 分，二级 35 分；安徽不设三级。"
   },
   {
     "pattern": "CSP-J 2026",
-    "priority": 99
+    "priority": 99,
+    "note": "安徽（AH）第二轮评级分数线：一级 261 分，二级 184 分，三级 114 分。"
   },
   {
     "pattern": "NOI 2026（含夏令营）",
